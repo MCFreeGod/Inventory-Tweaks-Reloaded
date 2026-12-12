@@ -4,11 +4,19 @@
 
 <h1 align="center">Inventory Tweaks: Reloaded</h1>
 
-<p align="center">Inventory Tweaks for <b>Minecraft 26.4 + NeoForge</b>, rebuilt from the 1.12.2 original.</p>
+<p align="center">Inventory Tweaks for <b>Minecraft 26.3+</b> with <b>NeoForge</b>, rebuilt from the 1.12.2 original.</p>
 
 The original project is no longer updated. This is a port that keeps the way it
 behaved: the buttons in the corner of every container, the R key, the middle
 click, and a tool that quietly replaces itself when it breaks.
+
+## Requirements
+
+Minecraft 26.3 or newer, with NeoForge. Each release is built for one Minecraft
+version and will not load on another, because the client GUI API changes between
+them: the Minecraft version is part of the jar file name and of the release
+title, so pick the file that matches your game. The 26.3 line is 0.1.x; 26.4 and
+newer use 0.2.x and up.
 
 ## What it does
 
