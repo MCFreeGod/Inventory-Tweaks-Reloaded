@@ -39,7 +39,7 @@ public abstract class IconButton extends AbstractWidget {
     }
 
     @Override
-    protected void extractWidgetRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    protected void extractWidgetRenderState(GuiGraphicsExtractor graphics) {
         boolean hovered = isHovered();
         int body = hovered ? BODY_HOVER : BODY;
         int symbolColor = hovered ? SYMBOL_HOVER : SYMBOL;

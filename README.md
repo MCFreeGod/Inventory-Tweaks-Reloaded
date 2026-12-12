@@ -4,7 +4,7 @@
 
 <h1 align="center">Inventory Tweaks: Reloaded</h1>
 
-<p align="center">Inventory Tweaks for <b>Minecraft 26.3 + NeoForge</b>, rebuilt from the 1.12.2 original.</p>
+<p align="center">Inventory Tweaks for <b>Minecraft 26.4 + NeoForge</b>, rebuilt from the 1.12.2 original.</p>
 
 The original project is no longer updated. This is a port that keeps the way it
 behaved: the buttons in the corner of every container, the R key, the middle
@@ -88,7 +88,7 @@ sorting them would duplicate or delete items.
 
 ## Building
 
-Requires JDK 25 (Minecraft 26.3 class files are major version 69).
+Requires JDK 25 (Minecraft 26.4 class files are major version 69).
 
 ```bash
 cd mod
@@ -129,6 +129,6 @@ MIT. See [LICENSE](LICENSE).
 This is a derivative of [Inventory Tweaks](https://github.com/Inventory-Tweaks/inventory-tweaks)
 by Marwane Kalam-Alami (MIT, 2011-2013). The sorting algorithm, rule syntax,
 button layout and auto-refill behaviour are ported from that codebase; the
-NeoForge / Minecraft 26.3 implementation is new.
+NeoForge / Minecraft 26.4 implementation is new.
 
 Parts of this codebase were written with AI assistance.

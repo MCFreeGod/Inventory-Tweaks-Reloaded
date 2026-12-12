@@ -154,8 +154,8 @@ public final class ClientEvents {
      * them at {@code xSize - 16 - 37}, {@code -25}, {@code -13} and {@code -1}.
      */
     private static void addChestButtons(ScreenEvent.Init.Post event, AbstractContainerScreen<?> screen) {
-        int right = screen.leftPos + screen.imageWidth;
-        int top = screen.topPos + 5;
+        int right = screen.getLeftPos() + screen.getImageWidth();
+        int top = screen.getTopPos() + 5;
 
         event.addListener(new SortButton(right - 53, top, SortMode.DEFAULT,
                 Component.translatable("invtweaks.button.chest1.tooltip"),
@@ -170,8 +170,8 @@ public final class ClientEvents {
     }
 
     private static void addSettingsButton(ScreenEvent.Init.Post event, AbstractContainerScreen<?> screen) {
-        int right = screen.leftPos + screen.imageWidth;
-        int top = screen.topPos + 5;
+        int right = screen.getLeftPos() + screen.getImageWidth();
+        int top = screen.getTopPos() + 5;
         event.addListener(new SettingsButton(right - 17, top,
                 Component.translatable("invtweaks.button.settings.tooltip"),
                 () -> Minecraft.getInstance().gui.setScreen(new SettingsScreen(screen))));

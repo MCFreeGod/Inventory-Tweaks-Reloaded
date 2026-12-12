@@ -17,13 +17,13 @@ description='''Restores the classic Inventory Tweaks experience: R-key sorting, 
     # Any NeoForge build for this Minecraft version. A bare version string is
     # parsed by Maven's VersionRange as an exact pin, which would lock the mod
     # to one loader build.
-    versionRange="[26.3,)"
+    versionRange="[${minecraft_version},)"
     ordering="NONE"
     side="BOTH"
 
 [[dependencies.${mod_id}]]
     modId="minecraft"
     type="required"
-    versionRange="[26.3]"
+    versionRange="[${minecraft_version}]"
     ordering="NONE"
     side="BOTH"

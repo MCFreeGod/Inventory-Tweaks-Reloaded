@@ -227,7 +227,7 @@ public final class AutoRefill {
             }
             Minecraft.getInstance().getSoundManager().play(
                     net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(
-                            net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.0F));
+                            net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK));
         }
     }
 }

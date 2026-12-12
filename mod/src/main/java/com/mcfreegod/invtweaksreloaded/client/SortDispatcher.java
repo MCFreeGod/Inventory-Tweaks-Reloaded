@@ -113,7 +113,7 @@ public final class SortDispatcher {
             return false;
         }
         AbstractContainerScreen<?> containerScreen = (AbstractContainerScreen<?>) screen;
-        Slot hovered = containerScreen.hoveredSlot;
+        Slot hovered = containerScreen.getRawHoveredSlot();
         if (hovered == null) {
             return false;
         }
@@ -155,7 +155,7 @@ public final class SortDispatcher {
             return;
         }
         Minecraft mc = Minecraft.getInstance();
-        mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));
+        mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK));
     }
 
     /** Remembers which algorithm the middle-click button used last. */

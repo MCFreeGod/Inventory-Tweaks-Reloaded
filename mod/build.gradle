@@ -19,12 +19,6 @@ java {
 neoForge {
     version = project.neoforge_version
 
-    // Access transformers: the classic buttons are anchored to the GUI frame
-    // (leftPos/topPos/imageWidth/imageHeight) and middle-click needs the
-    // hovered slot. The 26.3 sources jar shows them as public, but the compiled
-    // artifact still declares them protected, so this is required.
-    accessTransformers.from 'src/main/resources/META-INF/accesstransformer.cfg'
-
     runs {
         client {
             client()
