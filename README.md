@@ -6,6 +6,11 @@
 
 <p align="center">Inventory Tweaks for <b>Minecraft 26.3+</b> with <b>NeoForge</b>, rebuilt from the 1.12.2 original.</p>
 
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks-reloaded"><img src="https://img.shields.io/curseforge/dt/1802630?logo=curseforge&label=CurseForge" alt="CurseForge downloads"></a>
+  <a href="https://github.com/MCFreeGod/Inventory-Tweaks-Reloaded/releases/latest"><img src="https://img.shields.io/github/v/release/MCFreeGod/Inventory-Tweaks-Reloaded?label=GitHub" alt="Latest release"></a>
+</p>
+
 The original project is no longer updated. This is a port that keeps the way it
 behaved: the buttons in the corner of every container, the R key, the middle
 click, and a tool that quietly replaces itself when it breaks.
